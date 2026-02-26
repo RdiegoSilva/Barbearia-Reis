@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Loja | Barbearia Reis</title>
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- ícones -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="header">
+  <div class="brand">
+    <img src="img/logo.png" class="logo-img">
+    <h1>BARBEARIA REIS</h1>
+  </div>
+
+  <nav>
+    <a href="index.html">Início</a>
+    <a href="agendar.html">Agendar</a>
+    <a href="loja.html">Loja</a>
+    <a href="contato.html">Contato</a>
+  </nav>
+</header>
+
+
+<section class="products">
+
+  <!-- ================= POMADA ================= -->
+  <div class="product-card">
+
+    <img src="https://embaixador.cdn.magazord.com.br/img/2023/04/produto/469/efeito-brilo-250g-02.png">
+
+    <h3>Pomada Modeladora</h3>
+    <p class="price">R$ 30</p>
+
+    <div class="qty">
+      <button onclick="menos(this)">−</button>
+      <input value="1" readonly>
+      <button onclick="mais(this)">+</button>
+    </div>
+
+    <button class="buy-btn"
+      onclick="comprar('Pomada Modeladora',30,this)">
+      <i class="fa-brands fa-whatsapp"></i>
+      Comprar
+    </button>
+
+  </div>
+
+
+  <!-- ================= ÓLEO ================= -->
+  <div class="product-card">
+
+    <img src="https://cdn.dooca.store/146215/products/captura-de-tela-2024-02-05-as-155820.png?v=1707159573&webp=0">
+
+    <h3>Óleo para Barba</h3>
+    <p class="price">R$ 25</p>
+
+    <div class="qty">
+      <button onclick="menos(this)">−</button>
+      <input value="1" readonly>
+      <button onclick="mais(this)">+</button>
+    </div>
+
+    <button class="buy-btn"
+      onclick="comprar('Óleo para Barba',25,this)">
+      <i class="fa-brands fa-whatsapp"></i>
+      Comprar
+    </button>
+
+  </div>
+
+<!-- ================= MÁQUINA DE ACABAMENTO ================= -->
+<div class="product-card">
+
+  <img src="https://http2.mlstatic.com/D_NQ_NP_2X_614514-MLA95243288116_102025-F.webp">
+
+  <h3>Máquina De Acabamento</h3>
+  <p class="price">R$ 30</p>
+
+  <div class="qty">
+    <button onclick="menos(this)">−</button>
+    <input value="1" readonly>
+    <button onclick="mais(this)">+</button>
+  </div>
+
+  <button class="buy-btn"
+    onclick="comprar('Máquina De Acabamento',30,this)">
+    <i class="fa-brands fa-whatsapp"></i>
+    Comprar
+  </button>
+
+</div>
+
+<!-- ================= MINOXIDIL ================= -->
+<div class="product-card">
+
+  <img src="https://cdn.awsli.com.br/2500x2500/1804/1804375/produto/171474372/a39bdd3e63.jpg">
+
+  <h3>Minoxidil</h3>
+  <p class="price">R$ 70</p>
+
+  <div class="qty">
+    <button onclick="menos(this)">−</button>
+    <input value="1" readonly>
+    <button onclick="mais(this)">+</button>
+  </div>
+
+  <button class="buy-btn"
+    onclick="comprar('Minoxidil',70,this)">
+    <i class="fa-brands fa-whatsapp"></i>
+    Comprar
+  </button>
+
+</div>
+</section>
+
+<script>
+function mais(btn){
+  let input = btn.parentElement.querySelector("input");
+  input.value++;
+}
+
+function menos(btn){
+  let input = btn.parentElement.querySelector("input");
+  if(input.value > 1) input.value--;
+}
+
+function comprar(nome, preco, btn){
+  let qtd = btn.parentElement.querySelector("input").value;
+  let total = qtd * preco;
+
+  let msg = `Olá! Quero comprar:%0A${nome}%0AQuantidade: ${qtd}%0ATotal: R$ ${total}`;
+
+  window.open(`https://wa.me/5588999999999?text=${msg}`);
+}
+</script>
+
+</body>
+</html>

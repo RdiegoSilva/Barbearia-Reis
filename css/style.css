@@ -1,0 +1,487 @@
+/* ===== RESET ===== */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg,#0a0a0a,#141414);
+  color:#fff;
+  overflow-x:hidden;
+}
+
+/* ===== HEADER ===== */
+.header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 60px;
+  background:#0b0b0b;
+  border-bottom:1px solid #222;
+  position:sticky;
+  top:0;
+  z-index:10;
+}
+
+.brand{
+  display:flex;
+  align-items:center;
+  gap:14px;
+}
+
+.logo-img{
+  width:55px;
+  height:55px;
+  border-radius:50%;
+  border:2px solid #d4af37;
+}
+
+.header h1{
+  font-weight:600;
+  letter-spacing:2px;
+  font-size:20px;
+  color:#d4af37;
+}
+
+/* ===== NAV ===== */
+nav a{
+  margin-left:30px;
+  text-decoration:none;
+  color:#fff;
+  font-weight:500;
+  transition:.3s;
+  position:relative;
+}
+
+nav a:hover{
+  color:#d4af37;
+}
+
+/* ===== HERO ===== */
+.hero{
+  height:90vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  background:
+  linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+  url("https://images.unsplash.com/photo-1621605815971-fbc98d665033");
+  background-size:cover;
+  background-position:center;
+  animation:fadeIn 1s ease;
+}
+
+.hero h2{
+  font-size:55px;
+  font-weight:700;
+  margin-bottom:15px;
+}
+
+.hero p{
+  opacity:.8;
+  margin-bottom:30px;
+}
+
+/* ===== BOTÕES ===== */
+.btn{
+  background:#d4af37;
+  color:#000;
+  border:none;
+  padding:14px 30px;
+  font-weight:600;
+  letter-spacing:1px;
+  cursor:pointer;
+  transition:.3s;
+}
+
+.btn:hover{
+  transform:scale(1.05);
+  box-shadow:0 0 20px #d4af37;
+}
+
+/* ===== SEÇÕES ===== */
+.section{
+  padding:90px 20px;
+}
+
+.title{
+  text-align:center;
+  font-size:32px;
+  margin-bottom:40px;
+  color:#d4af37;
+}
+
+/* ===== SERVIÇOS LIMPO E PROFISSIONAL ===== */
+
+.servicos{
+  margin-top:20px;
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+}
+
+.servicos label{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:#121212;
+  border:1px solid #222;
+  padding:14px 18px;
+  border-radius:8px;
+  cursor:pointer;
+  transition:.25s;
+  font-size:15px;
+}
+
+.servicos label:hover{
+  border-color:#d4af37;
+  background:#1b1b1b;
+}
+
+/* checkbox bonito nativo */
+.servicos input[type="checkbox"]{
+  width:20px;
+  height:20px;
+  margin-right:12px;
+  accent-color:#d4af37; /* dourado elegante */
+  cursor:pointer;
+}
+
+.item-left{
+  display:flex;
+  align-items:center;
+}
+
+.preco{
+  color:#d4af37;
+  font-weight:600;
+}
+/* ===== CARDS ===== */
+.card{
+  background:#181818;
+  max-width:500px;
+  margin:50px auto;
+  padding:30px;
+  border-radius:12px;
+  border:1px solid #222;
+  box-shadow:0 0 25px rgba(0,0,0,.5);
+  animation:fadeUp .6s ease;
+}
+
+.card input{
+  width:100%;
+  padding:12px;
+  margin:10px 0;
+  background:#101010;
+  border:1px solid #333;
+  color:#fff;
+}
+
+.card input:focus{
+  border-color:#d4af37;
+  outline:none;
+}
+
+/* ===== SERVIÇOS PREMIUM (SEM PREÇO) ===== */
+
+.services-grid{
+  max-width:900px;
+  margin:auto;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:22px;
+  margin-top:40px;
+}
+
+.service-box{
+  background:#161616;
+  border:1px solid #222;
+  padding:30px 10px;
+  text-align:center;
+  font-size:18px;
+  font-weight:500;
+  letter-spacing:1px;
+  border-radius:10px;
+  transition:.3s;
+  color:#fff;
+}
+
+/* efeito premium */
+.service-box:hover{
+  border-color:#d4af37;
+  color:#d4af37;
+  transform:translateY(-6px);
+  box-shadow:0 0 20px rgba(212,175,55,.25);
+}
+
+/* ===== LOJA ===== */
+.products{
+  display:flex;
+  justify-content:center;
+  gap:40px;
+  flex-wrap:wrap;
+  padding:70px 20px;
+}
+
+.product{
+  background:#181818;
+  padding:20px;
+  border-radius:10px;
+  width:240px;
+  text-align:center;
+  transition:.3s;
+}
+
+.product img{
+  width:100%;
+  height:220px;
+  object-fit:cover;
+  border-radius:8px;
+  margin-bottom:10px;
+}
+
+.product:hover{
+  transform:translateY(-8px);
+  box-shadow:0 0 20px rgba(212,175,55,.3);
+}
+
+/* ===== FOOTER ===== */
+footer{
+  text-align:center;
+  padding:25px;
+  background:#0b0b0b;
+  border-top:1px solid #222;
+  margin-top:60px;
+  color:#aaa;
+}
+
+/* ===== ANIMAÇÕES ===== */
+@keyframes fadeIn{
+  from{opacity:0}
+  to{opacity:1}
+}
+
+@keyframes fadeUp{
+  from{opacity:0; transform:translateY(20px)}
+  to{opacity:1; transform:translateY(0)}
+}
+
+/* ===== RESPONSIVO ===== */
+@media(max-width:768px){
+  .hero h2{
+    font-size:32px;
+  }
+
+  .header{
+    flex-direction:column;
+    gap:15px;
+  }
+
+  nav a{
+    margin-left:15px;
+  }
+
+}
+
+/* =======================================
+   FORÇAR REMOÇÃO DO ESTILO PADRÃO LINK
+======================================= */
+
+.contato-btn,
+.contato-btn:link,
+.contato-btn:visited,
+.contato-btn:hover,
+.contato-btn:active{
+  text-decoration:none !important;
+  color:#fff !important;
+}
+
+
+/* BOTÃO BONITO */
+
+.contato-area{
+  display:flex;
+  flex-direction:column;
+  gap:18px;
+  margin-top:25px;
+}
+
+.contato-btn{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:12px;
+
+  background:#151515;
+  border:1px solid #222;
+
+  padding:16px;
+  border-radius:10px;
+
+  font-size:16px;
+  font-weight:500;
+
+  transition:.3s;
+}
+
+.contato-btn i{
+  color:#d4af37;
+  font-size:20px;
+}
+
+.contato-btn:hover{
+  border-color:#d4af37;
+  color:#d4af37 !important;
+  transform:translateY(-4px);
+  box-shadow:0 0 15px rgba(212,175,55,.3);
+}
+
+.product-card img{
+  width:100%;
+  height:220px;
+  object-fit:contain; /* mostra inteira sem cortar */
+  background:#111;
+  padding:10px;
+}
+/* =================================
+   LOJA PREMIUM PRO (UPGRADE)
+================================= */
+
+.products{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:35px;
+  padding:80px 40px;
+  max-width:1100px;
+  margin:auto;
+}
+
+
+/* ===== CARD ===== */
+.product-card{
+  background:linear-gradient(145deg,#141414,#1b1b1b);
+  border:1px solid #222;
+  border-radius:16px;
+  padding:22px;
+  text-align:center;
+
+  transition:.35s;
+  position:relative;
+}
+
+.product-card:hover{
+  transform:translateY(-10px);
+  border-color:#d4af37;
+  box-shadow:0 0 30px rgba(212,175,55,.25);
+}
+
+
+/* ===== IMAGEM ===== */
+.product-card img{
+  width:100%;
+  height:220px;
+  object-fit:contain;
+  background:#0e0e0e;
+  padding:18px;
+  border-radius:12px;
+  margin-bottom:15px;
+}
+
+
+/* ===== TITULO ===== */
+.product-card h3{
+  font-size:18px;
+  font-weight:600;
+  margin-bottom:6px;
+}
+
+
+/* ===== PREÇO ===== */
+.price{
+  color:#d4af37;
+  font-size:18px;
+  font-weight:700;
+  margin-bottom:18px;
+}
+
+
+/* ===== QUANTIDADE ===== */
+.qty{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:12px;
+  margin-bottom:18px;
+}
+
+.qty button{
+  width:36px;
+  height:36px;
+  border-radius:50%;
+  border:none;
+  background:#222;
+  color:#fff;
+  font-size:18px;
+  cursor:pointer;
+  transition:.25s;
+}
+
+.qty button:hover{
+  background:#d4af37;
+  color:#000;
+}
+
+.qty input{
+  width:45px;
+  height:36px;
+  text-align:center;
+  background:#101010;
+  border:1px solid #333;
+  border-radius:6px;
+  color:#fff;
+  font-size:14px;
+}
+
+
+/* ===== BOTÃO COMPRAR ===== */
+.buy-btn{
+  width:100%;
+  padding:14px;
+  border:none;
+  border-radius:10px;
+
+  background:#d4af37;
+  color:#000;
+
+  font-weight:700;
+  letter-spacing:.5px;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:10px;
+
+  cursor:pointer;
+  transition:.3s;
+}
+
+.buy-btn i{
+  font-size:16px;
+}
+
+.buy-btn:hover{
+  transform:scale(1.06);
+  box-shadow:0 0 18px #d4af37;
+}
+
+
+/* ===== RESPONSIVO ===== */
+@media(max-width:600px){
+  .products{
+    padding:40px 15px;
+  }
+}
